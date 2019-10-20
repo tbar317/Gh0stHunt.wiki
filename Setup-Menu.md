@@ -15,7 +15,9 @@ When you setup the working directory, remember not to put quotes around the path
 
 When setting the trusted hosts information, you can specify what IP addresses with which you want to allow WinRM communication. Be careful on this choice or you could allow your system to be compromised. You can use the * as wildcard if you want (i.e. 192.168.131.*) will work in place of 192.168.131.0/24. 
 
-When setting the host information, you can specify whether to load the hosts from a host file or use Gh0sthunt to discover your hosts. If you allow Gh0sthunt to run host discovery then it will only discover hosts that it can actively ping. I plan to add a port scanning function in future releases. The file you load needs to be in the working directory and can have any name you want. If you run the host discovery, then the hosts file will be saved in the working directory as remote_hosts.txt. You will also need to input the IP for the domain controller. If you fail to input the IP for the domain controller, the program will not error out; you simply will not be able to run anything in the "Domain Enumeration" menu.
+When setting the host information, you can specify whether to load the hosts from a host file or use Gh0sthunt to discover your hosts. If you allow Gh0sthunt to run host discovery then it will only discover hosts that it can actively ping. I plan to add a port scanning function in future releases. The file you load needs to be in the working directory and can have any name you want. If you run the host discovery, then the hosts file will be saved in the working directory as remote_hosts.txt. 
+
+You will also need to input the IP for the domain controller. If you fail to input the IP for the domain controller, the program will not error out; you simply will not be able to run anything in the "Domain Enumeration" menu.
 
 When setting the credentials, you must provide a short name for the domain, administrative username and the administrator's password.  
 
