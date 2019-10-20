@@ -1,1 +1,2 @@
 The Hunt Menu can only be used if you have loaded IOC files. The Hunt Menu will allow you to search for File Name IOCs, File Hash IOCs, Service Name IOCs, Scheduled Task Name IOCs, and Registry IOCs.  The Registry IOCs only checks the common persistent locations currently but I'm planning to add a number of other persistence locations in the future. The File Name IOCs and File Hash IOCs hunt will take some time to search for those IOCs on each system.
+
