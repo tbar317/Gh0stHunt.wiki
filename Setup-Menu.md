@@ -97,7 +97,7 @@ Next you will load the credentials to connect to the remote hosts. You must prov
 
 **Please hit ENTER in to continue.**
  
-The last step is to the IOC files, you can set any number of the IOC files or all of them at this time. If you choose not to load one of the IOC files, the program will not error out. However, you will not be to run the hunt function for that IOC type. I recommend creating all the IOC files in your working directory and loading them even if they are empty. Each time you discover a new IOC and add that IOC to the appropriate IOC file, you need to reload the file for that IOC type via the setup menu.
+The last step is to load the IOC files. You can set any number of the IOC files or all of them at this time. If you choose not to load one of the IOC files, the program will not error out. However, you will not be to run the hunt function for that IOC type. I recommend creating all the IOC files in your working directory and loading them even if they are empty. Each time you discover a new IOC and add that IOC to the appropriate IOC file, you need to reload the file for that IOC type via the setup menu.
 
 For each IOC type, you will be asked if you want to load that IOC type. Answer 'yes or no'. If you answer 'yes', you will be prompted for a path to the IOC type. Enter the name of the file holding that IOC type in your working directory. When you hit enter, Gh0sthunt will read the contents of the file and will provide you a count of how many IOCs are being loaded for that IOC type.  
 
