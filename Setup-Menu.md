@@ -15,7 +15,7 @@ The program starts by checking the execution Policy. It will then prompt you to 
 
 Gh0stHunt will check for you current working directory then ask you if you want to setup that location as the working directory. This is a 'yes or no' question. If you answer 'no', then you will be prompted to enter the location that you want to work from and save your output files.
 
-****Do you want to save your work in the current working directory @ 'D:\tbar317\Gh0stHunt'?    ****
+Do you want to save your work in the current working directory @ 'D:\tbar317\Gh0stHunt'?   
 **yes**
 
 **The Working Directory is set @ D:\tbar317\Gh0stHunt**
