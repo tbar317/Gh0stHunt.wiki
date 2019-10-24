@@ -11,7 +11,20 @@ The first step in running Gh0stHunt is to run thru the Setup Menu. The Setup Men
 [M] : Return to the Main Menu  
 [Q] : Exit the Program    
 
-When you setup the working directory, remember not to put quotes around the path. The working directory will be where all of your files output to csv are stored and also where the program looks for any files you may need to input into Gh0stHunt.  
+The program starts by checking the execution Policy. It will then prompt you to setup the working directory.  
+
+Gh0stHunt will check for you current working directory then ask you if you want to setup that location as the working directory. This is a 'yes or no' question. If you answer 'no', then you will be prompted to enter the location that you want to work from and save your output files.
+
+**Do you want to save your work in the current working directory @ 'D:\tbar317\Gh0stHunt'?  **
+**yes**
+
+**The Working Directory is set @ D:\tbar317\Gh0stHunt**
+
+**Please hit enter to continue**
+
+When you setup the working directory, don't put quotes around the path. The working directory will be where all of your files output to csv are stored and also where the program looks for any files you may need to input into Gh0stHunt.  
+
+
 
 When setting the trusted hosts information, you can specify what IP addresses with which you want to allow WinRM communication. Be careful on this choice or you could allow your system to be compromised. You can use the * as wildcard if you want (i.e. 192.168.131.*) will work in place of 192.168.131.0/24. 
 
