@@ -48,8 +48,8 @@ The next step is setting the host information, you can specify whether to load t
 
 **Hit ENTER to continue.**
 
-**Please enter the name of the host file in D:\tbar317\Gh0stHunt**   
-**remote-hosts.txt  **
+**Please enter the name of the host file in D:\tbar317\Gh0stHunt**    
+**remote-hosts.txt**
 
 **Setting up a directory in the working directory for each discovered host.**
 
