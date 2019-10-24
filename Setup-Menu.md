@@ -26,7 +26,7 @@ When you setup the working directory, don't put quotes around the path. The work
 
 The next step is setting up the trusted hosts information. You can specify what IP addresses with which you want to allow WinRM communication. Be careful on this choice or you could allow your system to be compromised. You can use the * as wildcard if you want (i.e. 192.168.131.*) will work in place of 192.168.131.0/24.   
 
-**Enter a subnet for your IP address range (Example: 172.16.12.* or 172.16.12.0/24)**  
+**Enter a subnet for your IP address range (Example: 172.16.12.0/24)**  
 **192.168.131.0/24**
 
 **Checking information on Trusted Hosts...**
@@ -35,7 +35,7 @@ The next step is setting up the trusted hosts information. You can specify what 
 
 **Information on Trusted Host is set...**
 
-**Please hit ENTER in to continue. **
+**Please hit ENTER in to continue.**
   
 The next step is setting the host information, you can specify whether to load the hosts from a host file or use Gh0sthunt to discover your hosts. If you allow Gh0sthunt to run host discovery then it will only discover hosts that it can actively ping. The file you load needs to be in the working directory and can have any name you want. If you run the host discovery, then the hosts file will be saved in the working directory as remote_hosts.txt.
 
@@ -73,13 +73,90 @@ The next step is setting the host information, you can specify whether to load t
 
 Gh0sthunt will automatically create a directory named for each host discovered and build those host files in the current working directory. If the host file already exists in the current working directory, then it will tell you the host file already exists and prompts for you to continue.
 
-You will also need to input the IP for the domain controller. If you fail to input the IP for the domain controller, the program will not error out; you simply will not be able to run anything in the "Domain Enumeration" menu.
+The next step is to input the IP for the domain controller. If you fail to input the IP for the domain controller, the program will not error out; you simply will not be able to run anything in the "Domain Enumeration" menu.
 
-When setting the credentials, you must provide a short name for the domain, administrative username and the administrator's password.  
+**Enter the ip address of the target domain controller**
+**192.168.131.100**
 
-When setting the IOC files, you can set any number of the IOC files or all of them. I recommend creating all the IOC files in your working directory and loading them even if they are empty. Each time you discover a new IOC and add that IOC to the appropriate IOC file, you need to reload the files via the setup menu.
+**Domain Controller at 192.168.131.100 is set.**
 
+**Setting up Credentials to use on the remote host(s)...**   
 
+Next you will load the credentials to connect to the remote hosts. You must provide a short name for the domain, administrative username and the administrator's password. The password will load as a secure string.
+
+**Enter the domain short name**
+**TEST2**
+
+**Enter the username to connect to the remote system(s)**   
+**gh0sttest.admin**
+
+**Please enter the password to connect to the remote system(s): password**   
+  NOTE: your password will be in a secure string.
+
+**User Credentials loaded...**
+
+**Please hit ENTER in to continue.**
+ 
+The last step is to the IOC files, you can set any number of the IOC files or all of them at this time. If you choose not to load one of the IOC files, the program will not error out. However, you will not be to run the hunt function for that IOC type. I recommend creating all the IOC files in your working directory and loading them even if they are empty. Each time you discover a new IOC and add that IOC to the appropriate IOC file, you need to reload the file for that IOC type via the setup menu.
+
+For each IOC type, you will be asked if you want to load that IOC type. Answer 'yes or no'. If you answer 'yes', you will be prompted for a path to the IOC type. Enter the name of the file holding that IOC type in your working directory. When you hit enter, Gh0sthunt will read the contents of the file and will provide you a count of how many IOCs are being loaded for that IOC type.  
+
+**Verify you put IOC text files in D:\tbar317\Gh0stHunt.**
+
+**Hit ENTER to continue**
+
+**Do you want to enter file IOCs? yes or no**
+**yes**
+**Please enter a path to your File IOCs:**
+**files.txt**
+**Loading 26 known file IOCs...**
+
+**Do you want to enter Network Connection IOCs? yes or no**
+**yes**
+**Please enter a path to your Network Connection IOCs:**
+**ips.txt**
+**Loading 22 known IP IOCS...**
+
+**Do you want to enter Registry IOCs? yes or no**
+**yes**
+**Please enter a path to your Registry IOCs:**
+**keys.txt**
+
+**Loading 15 known Registry IOCs...**
+
+**Do you want to enter Schedule Task IOCs? yes or no**
+**yes**
+**Please enter a path to your Scheduled Task IOCs:**
+**jobs.txt**
+
+**Loading 1 known Scheduled Task IOC...**
+
+**Do you want to enter Domain IOCs? yes or no**
+**yes**
+**Please enter a path to your Domain IOCs:**
+**domains.txt**
+
+**Loading 67 known Domain IOCs...**
+
+**Do you want to enter Service IOCs? yes or no**
+**yes**
+**Please enter a path to your Service IOCs:**
+**services.txt**
+
+**Loading 1 known Service IOCs...**
+
+**Do you want to enter filesystem hash IOCs? yes or no**
+**yes**
+**Please enter a path to your Hash IOCs:**
+**hashes.txt**
+
+**Loading 1 known Hash IOCs...**
+
+**IOC Information has been set...**
+
+**Hit ENTER to continue.**
+
+You have now completed the setup and are ready to enumerate the remote systems, baseline remote systems or hunt for knonw IOCs.
 
 
 
