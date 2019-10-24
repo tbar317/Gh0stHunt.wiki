@@ -26,7 +26,7 @@ When you setup the working directory, don't put quotes around the path. The work
 
 The next step is setting up the trusted hosts information. You can specify what IP addresses with which you want to allow WinRM communication. Be careful on this choice or you could allow your system to be compromised. You can use the * as wildcard if you want (i.e. 192.168.131.*) will work in place of 192.168.131.0/24.   
 
-**Enter a subnet for your IP address range (Example: 172.16.12.* or 172.16.12.0/24)   **
+**Enter a subnet for your IP address range (Example: 172.16.12.* or 172.16.12.0/24)**  
 **192.168.131.0/24**
 
 **Checking information on Trusted Hosts...**
@@ -48,7 +48,7 @@ The next step is setting the host information, you can specify whether to load t
 
 **Hit ENTER to continue.**
 
-**Please enter the name of the host file in D:\tbar317\Gh0stHunt   **
+**Please enter the name of the host file in D:\tbar317\Gh0stHunt**   
 **remote-hosts.txt  **
 
 **Setting up a directory in the working directory for each discovered host.**
