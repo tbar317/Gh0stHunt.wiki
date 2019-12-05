@@ -18,7 +18,7 @@ Use the comparison Menu to run scripts that will take your baseline results and 
 **Getting the Taskname,DisplayName and Status for all services on the remote system(s)...**  
 **Gathering Process Information for each host is complete.**  
 
-******Hit ENTER to continue. ******    
+**Hit ENTER to continue.**       
 
 After hitting enter you will either be directed to the next baseline task, next host, or back to the Baseline Menu depending on which options you chose. 
  
