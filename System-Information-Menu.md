@@ -5,11 +5,11 @@ The system information menu allows you to run the following tasks and return the
 [3] : Get Scheduled Tasks  
 [4] : Find A Specific File on the C: Drive   
 [5] : Get Directory Contents   
-[6] : Get Services
-[7] : Get Processes
-[8] : Get AutoRuns
-[9] : Get User Information   
-[10] : Get Group Information   
+[6] : Get Services    
+[7] : Get Processes  
+[8] : Get AutoRuns   
+[9] : Get User Information      
+[10] : Get Group Information      
 [11] : Get LocalGroup Information   
 [12] : Get Network Shares      
 [13] : Get Logical Drives       
