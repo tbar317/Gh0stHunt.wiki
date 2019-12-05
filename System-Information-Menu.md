@@ -1,4 +1,4 @@
-The system information menu allows you to run the following tasks and return the results to the display or to csv for further review.  
+The system information menu allows you to enumerate and analyze system information.    
 
 [1] : Get System Information  
 [2] : Get Common Registry Persistence Keys  
