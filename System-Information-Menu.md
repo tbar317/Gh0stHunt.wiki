@@ -21,9 +21,10 @@ The system information menu allows you to run the following tasks and return the
 [M] : Return to the Main Menu    
 [Q] : Exit the Program   
 
-The content below shows displays the input and output of selecting option one: Get System Information  
-All of the options have the same format.  
-    
+The content below displays the input and output of selecting option one: Get System Information.  
+  
+All of the options have the same format allowing you to choose whether to output to the console or csv, and whether or not to run the function against a single host or all hosts loaded from the hosts file.  
+
 **Please make a selection: 1**  
 **Getting system information...**  
 
