@@ -21,9 +21,11 @@ The system information menu allows you to run the following tasks and return the
 [M] : Return to the Main Menu    
 [Q] : Exit the Program   
 
-Each Function is setup just like the below. 
-Please make a selection: 1
-**Getting system information...**
+The content below shows displays the input and output of selecting option one: Get System Information  
+All of the options have the same format.  
+    
+**Please make a selection: 1**  
+**Getting system information...**  
 
 **Results can be Displayed to console or sent to a csv file.**
 
@@ -43,13 +45,14 @@ Please make a selection: 1
 **Getting System Information on remote hosts...**
 
 
-**caption           : Microsoft Windows 10 Enterprise**
-**OSArchitecture    : 64-bit**
-**Version           : 10.0.14393**
-**NumberofProcesses : 92**
-**NumberofUsers     : 12**
-**lastBootuptime    : 20190530141522.499570-420**
-**localdatetim      :**
-**PSComputerName    : 192.168.131.101**
-**RunspaceId        : 0739b7d2-7a1a-473d-aecf-2a6050f4333e**
+**caption           : Microsoft Windows 10 Enterprise**   
+**OSArchitecture    : 64-bit**   
+**Version           : 10.0.14393**   
+**NumberofProcesses : 92**   
+**NumberofUsers     : 12**   
+**lastBootuptime    : 20190530141522.499570-420**   
+**localdatetim      :**  
+**PSComputerName    : 192.168.131.101**  
+**RunspaceId        : 0739b7d2-7a1a-473d-aecf-2a6050f4333e**   
+
 
