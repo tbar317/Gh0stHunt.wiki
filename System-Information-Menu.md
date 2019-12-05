@@ -21,6 +21,7 @@ The system information menu allows you to run the following tasks and return the
 [M] : Return to the Main Menu    
 [Q] : Exit the Program   
 
+Each Function is setup just like the below. 
 Please make a selection: 1
 **Getting system information...**
 
