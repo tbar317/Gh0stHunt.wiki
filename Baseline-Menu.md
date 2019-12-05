@@ -2,6 +2,8 @@ The Baseline Menu will run a series of tasks and outputs the results of each tas
 
 Use the comparison Menu to run scripts that will take your baseline results and compare the results of the same command taken via the Baseline Menu or System Information Menu at a later time.  
 
+Below is an example of running a task in the Baseline Menu:  
+
 **Please make a selection: 4**
 
 **Results can be Displayed to console or sent to a csv file.**
